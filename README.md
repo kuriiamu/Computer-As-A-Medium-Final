@@ -6,3 +6,5 @@ I worked on this final solo, I did all the work in this project. The Mods I made
 The biggest Challenge was coding the spawner; the dash was easier. I had to measure the area I wanted the enemies to spawn in with cubes in the corner of the area I wanted.
 
 I might work on this assignment and add more rooms and different enemies.
+
+Playthrough Link: https://youtu.be/O_73Yqkg74Q
